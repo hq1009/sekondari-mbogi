@@ -1,0 +1,442 @@
+/* Rangi na mipangilio ya msingi: badilisha hapa */
+:root {
+  --green: #0f3d2e;
+  --navy: #12263f;
+  --cream: #faf6ea;
+  --tint: #f1ead4;
+  --gold: #c99a2e;
+  --text: #1d2a26;
+  --border: #e3dcc6;
+  --radius: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font: 1rem/1.65 "Segoe UI", system-ui, Arial, sans-serif;
+  color: var(--text);
+  background: var(--cream);
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  line-height: 1.25;
+  margin: 0 0 .6rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--green);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+figure {
+  margin: 0;
+}
+
+figcaption {
+  font-size: .9rem;
+  margin-top: .4rem;
+}
+
+.container {
+  width: min(92%, 1100px);
+  margin-inline: auto;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* Menyu ya juu */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--navy);
+  color: var(--cream);
+  border-bottom: 3px solid var(--gold);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  min-height: 64px;
+}
+
+.brand {
+  margin-right: auto;
+  text-decoration: none;
+  color: var(--cream);
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brand b {
+  font: 700 1.4rem Georgia, serif;
+  letter-spacing: .08em;
+}
+
+.brand small {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-size: .75rem;
+}
+
+.main-nav {
+  display: flex;
+  gap: .25rem;
+}
+
+.main-nav a,
+.site-footer a {
+  color: var(--cream);
+  text-decoration: none;
+  padding: .5rem .8rem;
+  border-radius: var(--radius);
+}
+
+.main-nav a:hover {
+  background: rgba(255, 255, 255, .12);
+}
+
+.menu-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  background: none;
+  color: var(--cream);
+  font-size: 1.4rem;
+  cursor: pointer;
+  border: 1px solid var(--gold);
+  border-radius: var(--radius);
+}
+
+/* Vitufe */
+.btn {
+  display: inline-block;
+  padding: .75rem 1.3rem;
+  border: 2px solid transparent;
+  border-radius: var(--radius);
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.btn-green {
+  background: var(--green);
+  color: #fff;
+}
+
+.btn-light {
+  border-color: var(--cream);
+  color: var(--cream);
+}
+
+.btn-outline {
+  border-color: var(--green);
+  color: var(--green);
+}
+
+.btn:hover {
+  filter: brightness(1.12);
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1.25rem;
+}
+
+/* Hero */
+.hero {
+  background: var(--green);
+  color: var(--cream);
+  padding: 3.5rem 0;
+}
+
+.hero-inner {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  margin-bottom: .4rem;
+}
+
+.kicker {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  font-size: .85rem;
+  font-weight: 600;
+}
+
+.motto {
+  color: var(--gold);
+  font: italic 1.25rem Georgia, serif;
+}
+
+.codes span {
+  display: inline-block;
+  margin: 0 .5rem .5rem 0;
+  padding: .25rem .9rem;
+  border: 1px solid rgba(255, 255, 255, .35);
+  border-radius: 999px;
+}
+
+.codes b {
+  color: var(--gold);
+}
+
+
+.photo {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, #1c5a44, var(--navy));
+  display: grid;
+  place-items: center;
+  color: rgba(250, 246, 234, .8);
+}
+
+.photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-photo {
+  border: 3px solid var(--gold);
+}
+
+/* Takwimu */
+.stats {
+  background: var(--navy);
+  color: var(--cream);
+  padding: 2rem 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.stats-grid div {
+  text-align: center;
+  padding: 1rem .5rem;
+  border: 1px solid rgba(255, 255, 255, .2);
+  border-radius: var(--radius);
+}
+
+.stats-grid b {
+  display: block;
+  color: var(--gold);
+  font: 700 1.5rem Georgia, serif;
+}
+
+/* Sehemu za kawaida */
+.section {
+  padding: 4rem 0;
+}
+
+.tint {
+  background: var(--tint);
+}
+
+.section h2 {
+  display: inline-block;
+  color: var(--green);
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  border-bottom: 3px solid var(--gold);
+  padding-bottom: .4rem;
+  margin-bottom: 1.5rem;
+}
+
+.subtitle {
+  margin-top: 2rem;
+  color: var(--navy);
+}
+
+.grid {
+  display: grid;
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.4rem;
+}
+
+.card h3 {
+  color: var(--green);
+}
+
+.card.gold {
+  border-top: 4px solid var(--gold);
+}
+
+.card p:last-child {
+  margin-bottom: 0;
+}
+
+.note {
+  background: #fff;
+  border-left: 4px solid var(--gold);
+  padding: .8rem 1rem;
+  max-width: 70ch;
+}
+
+/* Jedwali */
+.table-wrap {
+  overflow-x: auto;
+  max-width: 460px;
+  margin-bottom: 1.25rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+th, td {
+  padding: .6rem .9rem;
+  text-align: left;
+  border: 1px solid var(--border);
+}
+
+th {
+  background: var(--green);
+  color: var(--cream);
+}
+
+/* Mawasiliano na footer */
+.map {
+  width: 100%;
+  min-height: 300px;
+  border: 0;
+  border-radius: var(--radius);
+}
+
+.site-footer {
+  background: var(--navy);
+  color: var(--cream);
+  padding: 2.5rem 0 1rem;
+}
+
+.footer-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.footer-grid b {
+  color: var(--gold);
+  font: 1.3rem Georgia, serif;
+}
+
+.footer-grid nav a {
+  display: block;
+  padding: .15rem 0;
+}
+
+.copyright {
+  margin: 1.5rem auto 0;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, .2);
+  font-size: .9rem;
+}
+
+/* Tablet na kompyuta */
+@media (min-width: 700px) {
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .grid-2 {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .grid-3 {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+@media (min-width: 900px) {
+  .hero-inner {
+    grid-template-columns: 1.1fr .9fr;
+  }
+}
+
+/* Simu: menyu inafunguka chini ya header */
+@media (max-width: 860px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    background: var(--navy);
+    border-bottom: 3px solid var(--gold);
+    padding: .5rem 4%;
+  }
+
+  .main-nav.open {
+    display: flex;
+  }
+
+  .main-nav a {
+    padding: .8rem;
+  }
+}
